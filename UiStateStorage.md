@@ -23,7 +23,7 @@ UiStageStorage.getInstance().getDefaultPropertyGroup().registerProperty("my.key"
 ```
 In this example the registered property is a POJO with an observable value that controls the POJO instance itself. So you see you don't need a property to use the storage.
 
-### Ignore Invalid Values
+### Correcting Invalid Values
 ```Java
 UiStageStorage.getInstance().getDefaultPropertyGroup().registerProperty("my.key", Integer.class, myIntProperty, v -> Math.max(0, Math.min(100, v));
 ```
