@@ -37,4 +37,4 @@
 * IO
   * UIStageStorage
 * Threading
-  * JfxThreadPool
+  * [JfxUiThreadPool](https://github.com/KleinerHacker/jfex/wiki/JfxUiThreadPool)
