@@ -14,7 +14,7 @@
 * Dialogs
   * Login
 * Windows
-  * Splash (Swing based for startup)
+  * [FXSplash](https://github.com/KleinerHacker/jfex/wiki/FXSplash)
   * Wizard (based on ControlsFX Wizard)
 * Converters
   * Base64- / Hex-Converter
