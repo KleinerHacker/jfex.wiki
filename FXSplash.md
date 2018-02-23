@@ -2,7 +2,8 @@ The <code>FXSpalsh</code> can be used as splash screen implementation for JavaFX
 
 ## Examples
 
-<pre>public class App extends Application {
+```java
+public class App extends Application {
     private static SplashHolder splashHolder;
 
     public static void main(String[] args) {
@@ -16,4 +17,5 @@ The <code>FXSpalsh</code> can be used as splash screen implementation for JavaFX
         splashHolder.dismiss();
         ...
     }
-}</pre>
+}
+```
