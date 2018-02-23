@@ -3,17 +3,17 @@ The <code>FXSpalsh</code> can be used as splash screen implementation for JavaFX
 ## Examples
 
 <pre>public class App extends Application {
-  private static SplashHolder splashHolder;
+    private static SplashHolder splashHolder;
 
-  public static void main(String[] args) {
-    splashHolder = FXSplash.show(...);
-    ...
+    public static void main(String[] args) {
+        splashHolder = FXSplash.show(...);
+        ...
 
-    launch(args);
-  }
+        launch(args);
+    }
 
-  protected void start(Stage stage) {
-    splashHolder.dismiss();
-    ...
-  }
+    protected void start(Stage stage) {
+        splashHolder.dismiss();
+        ...
+    }
 }</pre>
