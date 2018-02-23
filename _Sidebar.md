@@ -34,6 +34,6 @@
     * for TextFields
     * for Spinner
 * IO
-  * UIStageStorage
+  * [UiStageStorage](https://github.com/KleinerHacker/jfex/wiki/UiStateStorage)
 * Threading
   * [JfxUiThreadPool](https://github.com/KleinerHacker/jfex/wiki/JfxUiThreadPool)
