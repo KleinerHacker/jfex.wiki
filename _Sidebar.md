@@ -2,7 +2,7 @@
   * ToolBox
   * ListViewEx
   * ComboBoxEx
-  * PDFViewer
+  * [PDFViewer](https://github.com/KleinerHacker/jfex/wiki/PDFViewer)
   * TreeComboBox
   * X-Spinner
   * BinaryTextField
