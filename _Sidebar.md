@@ -7,7 +7,6 @@
   * X-Spinner
   * BinaryTextField
   * OverlayProgressBar / OverlayProgressIndicator
-  * DataPane
   * FileChooserPane
   * DetailToolTip
   * Workflow
