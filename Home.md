@@ -14,4 +14,4 @@ __Maven__
 >&lt;/dependency></pre>
 
 __Gradle__
->compile group: 'com.github.kleinerhacker', name: 'jfex', version: '1.0.0'
+><pre>compile group: 'com.github.kleinerhacker', name: 'jfex', version: '1.0.0'</pre>
