@@ -1,3 +1,17 @@
 # JFex
 
 JFex is a very big Java FX Extension Library with components, utils, extended properties, converters, special IO support for properties, etc.
+
+## Usage
+
+The library is loacted in maven central repository:
+
+__Maven__
+><pre>&lt;dependency>
+>    &lt;groupId>com.github.kleinerhacker&lt;/groupId>
+>    &lt;artifactId>jfex&lt;/artifactId>
+>    &lt;version>1.0.0&lt;/version>
+>&lt;/dependency></pre>
+
+__Gradle__
+>compile group: 'com.github.kleinerhacker', name: 'jfex', version: '1.0.0'
