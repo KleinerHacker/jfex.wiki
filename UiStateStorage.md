@@ -36,7 +36,7 @@ UiStageStorage.getInstance().setFilename(".ui-config");
 So you can change the filename. Default is '.ui'.
 
 ## Supported Types
-Not all types are supported for the storage system; here is a list for all supported types:
+Not all types are supported for the storage system; here is a list with all supported types:
 * Byte, Short, Integer, Long
 * Float, Double
 * BigInteger, BigDecimal, Number
