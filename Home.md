@@ -10,7 +10,7 @@ __Maven__
 ><pre>&lt;dependency>
 >    &lt;groupId>com.github.kleinerhacker&lt;/groupId>
 >    &lt;artifactId>jfex&lt;/artifactId>
->    &lt;version>2.0.2&lt;/version>
+>    &lt;version>2.0.3&lt;/version>
 >&lt;/dependency></pre>
 
 __Gradle__
