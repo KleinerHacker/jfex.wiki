@@ -10,8 +10,8 @@ __Maven__
 ><pre>&lt;dependency>
 >    &lt;groupId>com.github.kleinerhacker&lt;/groupId>
 >    &lt;artifactId>jfex&lt;/artifactId>
->    &lt;version>2.0.3&lt;/version>
+>    &lt;version>3.0.0&lt;/version>
 >&lt;/dependency></pre>
 
 __Gradle__
-><pre>compile group: 'com.github.kleinerhacker', name: 'jfex', version: '2.0.3'</pre>
+><pre>compile group: 'com.github.kleinerhacker', name: 'jfex', version: '3.0.0'</pre>
